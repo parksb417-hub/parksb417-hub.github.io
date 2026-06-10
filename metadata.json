@@ -1,0 +1,6 @@
+{
+  "name": "박상범 변리사 개인 홈페이지",
+  "description": "레이블 특허법률사무소 박상범 대표변리사의 공식 개인 홈페이지 및 AI 지식재산권 사전 진단 도우미 서비스",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
